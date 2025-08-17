@@ -1,70 +1,99 @@
-# Getting Started with Create React App
+# 🎮 Jogo de Trigonometria
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um jogo educativo onde figuras geométricas caem na tela e o jogador deve identificar o número de lados de cada figura.
 
-## Available Scripts
+## 🎯 Como Jogar
 
-In the project directory, you can run:
+1. **Objetivo**: Identifique o número de lados das figuras que caem na tela
+2. **Controles**: Clique nos botões numéricos correspondentes ao número de lados
+3. **Pontuação**: 
+   - Acerto = +número de lados da figura
+   - Figura que cai sem ser clicada = -2 × número de lados
+   - **Regra especial**: Quadrados e losangos (4 lados)
+     - Acerto = +4 pontos
+     - Se cair = -8 pontos
 
-### `npm start`
+## 🔢 Figuras Disponíveis
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Polígonos de 3 a 12 lados
+- Polígonos de 15 e 20 lados
+- **Total**: 13 tipos diferentes
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Características
 
-### `npm test`
+- **Cores aleatórias** para cada figura (exceto branco)
+- **Velocidades variáveis** de queda
+- **Sistema anti-repetição**: não surgem duas figuras iguais simultaneamente
+- **Efeitos visuais** de explosão ao acertar
+- **Interface responsiva** para desktop e mobile
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Como Executar
 
-### `npm run build`
+1. Clone o repositório:
+   ```bash
+   git clone [url-do-repositorio]
+   cd jogo-trigometria
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Execute o jogo:
+   ```bash
+   npm start
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. Abra [http://localhost:3000](http://localhost:3000) no seu navegador
 
-### `npm run eject`
+## 🛠️ Tecnologias Utilizadas
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **React** - Interface do usuário
+- **Canvas API** - Renderização das figuras geométricas
+- **CSS3** - Estilização e animações
+- **JavaScript ES6+** - Lógica do jogo
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📱 Compatibilidade
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- ✅ Desktop (Chrome, Firefox, Safari, Edge)
+- ✅ Mobile (iOS Safari, Chrome Mobile)
+- ✅ Tablet
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎓 Valor Educativo
 
-## Learn More
+Este jogo ajuda a desenvolver:
+- **Reconhecimento de formas geométricas**
+- **Contagem e identificação de lados**
+- **Reflexos e coordenação**
+- **Matemática básica** (soma e subtração)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🏗️ Estrutura do Projeto
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+src/
+├── App.js          # Componente principal com lógica do jogo
+├── App.css         # Estilos do jogo
+├── index.js        # Ponto de entrada da aplicação
+└── index.css       # Estilos globais
+```
 
-### Code Splitting
+## 🎮 Dicas para Jogar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. **Observe bem** o formato da figura antes de clicar
+2. **Seja rápido**, mas preciso - figuras caem em velocidades diferentes
+3. **Priorize figuras complexas** (mais lados = mais pontos)
+4. **Atenção especial** aos quadrados e losangos (penalidade dobrada)
 
-### Analyzing the Bundle Size
+## 📈 Futuras Melhorias
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- [ ] Sistema de níveis de dificuldade
+- [ ] Ranking de pontuações
+- [ ] Modo multijogador
+- [ ] Efeitos sonoros
+- [ ] Mais tipos de figuras geométricas
+- [ ] Tutorial interativo
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Desenvolvido com ❤️ usando React**
