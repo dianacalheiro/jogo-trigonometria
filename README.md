@@ -31,8 +31,8 @@ Um jogo educativo onde figuras geométricas caem na tela e o jogador deve identi
 
 1. Clone o repositório:
    ```bash
-   git clone [url-do-repositorio]
-   cd jogo-trigometria
+   git clone https://github.com/dianacalheiro/jogo-trigonometria.git
+   cd jogo-trigonometria
    ```
 
 2. Instale as dependências:
